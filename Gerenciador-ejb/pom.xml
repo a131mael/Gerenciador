@@ -107,6 +107,14 @@
 			<scope>compile</scope>
 		</dependency>
 
+		<dependency>
+			<groupId>br.com.aaf.base</groupId>
+			<artifactId>base</artifactId>
+			<version>0.0.1-SNAPSHOT</version>
+			<type>jar</type>
+			<scope>compile</scope>
+		</dependency>
+
 		<!-- <dependency> <groupId>net.wasdev.maven.tools.targets</groupId> <artifactId>liberty-target</artifactId> 
 			<version>RELEASE</version> <type>pom</type> <scope>provided</scope> </dependency> -->
 
